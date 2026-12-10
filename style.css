@@ -11,10 +11,10 @@ html {
 body{ 
     background: #101016;
     color: #f4f1fa;
-    height:auto;
-    overflow:hidden;
     font-family: Arial,sans-serif;
-    min-height: 100vh;
+      min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 /*head*/
@@ -137,4 +137,12 @@ h2 {
 }
 
 
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
 
+.hero {
+    flex: 1;
+}
