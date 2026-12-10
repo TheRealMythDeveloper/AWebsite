@@ -126,16 +126,17 @@ h2 {
  
 
 .footer {
-       height: 75px;
+    height: 75px;
     padding: 0 8%;
     display: flex;
     justify-content: space-between;
     align-items: center;
     background: #171720;
-    border-bottom: 1px solid #292936;
+    border-top: 1px solid #292936;
 
+    margin-top: auto;
+    flex-shrink: 0;
 }
-
 
 main {
     flex: 1;
