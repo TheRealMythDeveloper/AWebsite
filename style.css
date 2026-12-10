@@ -32,7 +32,7 @@ header {
 
 }
 .logo span {
-    color: #a875ff;
+    color: #7587ff;
 
 }
 nav {
@@ -41,13 +41,13 @@ nav {
 
 }
 nav a {
-    color: #aaa8b8;
+    color: #a9a8b8;
     text-decoration: none;
     font-size: 14px;
 transition: 0.2s;
 }
 nav a:hover{
-    color: #b98aff;
+    color: #948aff;
 
 }
 
@@ -62,7 +62,7 @@ nav a:hover{
 
 }
 .eyebrow {
-    color: #725e95;
+    color: #605e95;
     font-size:12px;
     font-weight: bold;
     letter-spacing: 3px;
@@ -78,7 +78,7 @@ nav a:hover{
 
 }
 .hero h1 span {
-    color: #a875ff;
+    color: #635dd5;
 }
 .hero-description {
     color: #aaa8b8;
@@ -88,7 +88,7 @@ nav a:hover{
 }
 .main-button {
     display: inline-block;
-    background: #0b188a;
+    background: #2b3692;
     color: #100d18;
     padding: 15px 25px;
     border-radius: 5px;
@@ -99,7 +99,7 @@ nav a:hover{
 
 }
 .main-button:hover {
-    background: #c5a4ff;
+    background: #a4afff;
     transform: translateY(-3px);
 
 }
@@ -109,7 +109,7 @@ nav a:hover{
     display: flex; 
     align-items: center;
     justify-content: center;
-    border: 3px solid #a875ff;
+    border: 3px solid #7593ff;
     border-radius: 50%;
     color: #c5a4ff;
     font-size: 55px;
