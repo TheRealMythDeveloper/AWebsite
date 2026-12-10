@@ -2,10 +2,11 @@
     margin:0;
     padding: 0;
     box-sizing: border-box;
+    height:max-content;
 }
 html {
     scroll-behavior: smooth;
-
+height:max-content;
 }
 body{
     background: #101016;
@@ -88,7 +89,7 @@ nav a:hover{
 }
 .main-button {
     display: inline-block;
-    background: #2b3692;
+    background: #5962b3;
     color: #100d18;
     padding: 15px 25px;
     border-radius: 5px;
@@ -121,7 +122,7 @@ h2 {
     font-size: 38px;
     margin-bottom: 12px;
 }
-
+ 
 
 .footer {
        height: 75px;
