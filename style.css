@@ -10,6 +10,8 @@ html {
 body{
     background: #101016;
     color: #f4f1fa;
+    height:auto;
+    overflow:hidden;
     font-family: Arial,sans-serif;
 }
 
@@ -56,11 +58,11 @@ nav a:hover{
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: radial-gradient(circle at 80% 50%, #30204c 0%, transparent 35%);
+    background: radial-gradient(circle at 80% 50%, #242a9a 0%, transparent 35%);
 
 }
 .eyebrow {
-    color: #b58aff;
+    color: #725e95;
     font-size:12px;
     font-weight: bold;
     letter-spacing: 3px;
@@ -86,7 +88,7 @@ nav a:hover{
 }
 .main-button {
     display: inline-block;
-    background: #a875ff;
+    background: #0b188a;
     color: #100d18;
     padding: 15px 25px;
     border-radius: 5px;
@@ -113,7 +115,7 @@ nav a:hover{
     font-size: 55px;
     font-weight: 900;
     transform: rotate(-12deg);
-    box-shadow: 0 0 60px #7540aa44;
+    box-shadow: 0 0 60px #4c40aa44;
 }
 h2 {
     font-size: 38px;
@@ -121,6 +123,16 @@ h2 {
 }
 
 
+.footer {
+       height: 75px;
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #171720;
+    border-bottom: 1px solid #292936;
+
+}
 
 
 
