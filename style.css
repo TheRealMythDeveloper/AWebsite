@@ -137,7 +137,12 @@ h2 {
     margin-top: auto;
     flex-shrink: 0;
 }
-
+.footer p { 
+     color: #aaa8b8;
+    
+    line-height: 1.7;
+    margin: 25px 0;
+}
 main {
     flex: 1;
     display: flex;
@@ -146,4 +151,122 @@ main {
 
 .hero {
     flex: 1;
+}
+
+.mods-heading h1 {
+    font-size:55px;
+    margin-bottom: 12px;
+}
+
+/*Funnily enough, I only use proper css formatting if the option to tab finish the command is there..*/
+.mods-section {
+    min-height: 100px; 
+    padding: 70px 8%;
+    background:#101016;
+}
+.mods-heading {
+    margin-bottom:35px;
+
+}
+.mods-heading h1 {
+    font-size:55px ;
+    letter-spacing: -2px;
+    margin-bottom: 12px;
+}
+.mods-heading p:last-child {
+    color: #aaa8b8;
+    font-size: 15px;
+}
+.mod-search-controls {
+    margin-bottom: 35px;
+}
+.mod-search-controls input {
+    width: 100%;
+    max-width: 450px;
+    padding:15px 18px;
+    background:#1b1b29;
+    border: 1px solid #34344b;
+    border-radius:6px;
+    color:white;
+    font-size:14px;
+    outline:none;
+    transition:0.2s;
+}
+.mod-search-controls input:focus{
+    border-color: #7587ff;
+    box-shadow: 0 0 12px #5962b322;
+}
+.mod-search-controls input::placeholder {
+    color: #77778e;
+
+}
+.mod-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap:22px;
+}
+.mod-card {
+    background: #1a1a27;
+    border: 1px solid #303044;
+    border-radius: 8px;
+    overflow:hidden;
+    transition: 0.2s;
+}
+.mod-card:hover {
+    transform: translateY(-5px);
+    border-color: #7587ff;
+
+}
+.mod-art {
+    height: 180px;
+    background: #25253b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+.mod-art img {
+    width: 100%;
+    height: 100%;
+    object-fit:cover;
+}
+.mod-info {
+    padding: 18px;
+
+}
+.mod-info h3{
+    font-size: 19px;
+    margin-bottom: 9px;
+}
+.mod-info p {
+    color: #aaa8b8;
+    font-size: 13px;
+    line-height: 1.6;
+}
+.mod-rating {
+    margin-top:15px;
+    color:#8796ff;
+    font-weight: bold;
+    font-size: 17px;
+}
+.mod-songs {
+    margin-top:12px;
+    font-size: 12px;
+    color: #929292;
+}
+@media (max-width:650px) {
+    .mods-sectionP{
+        padding: 55px 6%;
+    }
+    .mods-heading h1 { 
+        font-size: 42px;
+    }
+    .mod-grid {
+        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+        gap: 12px;
+
+    }
+    .mod-art {
+        height: 140px;
+    }
 }
