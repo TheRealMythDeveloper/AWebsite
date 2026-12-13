@@ -28,14 +28,38 @@
     </div>
 <div class="mod-search-controls">
     <input type="text" id="modSearch" placeholder="search for a specific mod...">
-
+ 
 
 </div>
 <div id="modContainer" class="mod-grid"></div>
  </section>
+ <!--Mod Are--> 
+ <div class="mod-overlay" id="modOverlay">
+    <div class="mod-popup"> 
+        <button class="close-popup" id="closePopup">x </button>
+        <div class="popup-art">
+            <img id="popupArtwork" src="" alt="Mod artwork">
+        </div>
+        <div class="popup-content">
+            <p class="eyebrow">
+                Mod Profile  
+            </p>
+            <h2 id="popupName">Mod Name</h2>
+            <p id="popupCreator">Created by:</p>
+            <div class="popup-review">
+                <h3>Overall Review</h3>
+                <p id="popupReview"></p>
+ 
+            </div>   
+            <div class="popup-download">
+                <a id="popupDownload" href="#" target="_blank" rel="noopener noreferrer">Play the Mod Now!</a>
+            </div>
+
+        </div>
+ </div>
     </main>  
 <footer class="footer">
     <p>FNF Mods site. All gameplay belongs to the creators of the mod. Footage is mine. </p>
-</footer> 
+</footer>    
 <script src="script.js"></script>
     </body>     
