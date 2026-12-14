@@ -15,52 +15,52 @@ const mods =[
     },  
     {
         name: "Jaiden Animations: Breaking Point",
-        creator: "NO clue",
-        art: "Not yet",
+        creator: "ZayDash Animates ",
+        art: "images/BreakingPoint.jpg",
         review: "This mod is very well thought out.", 
-        download: ""      
+        download: "https://kbhgames.com/game/fnf-pibby-vs-jaiden-animations-breaking-point"      
     },
-     {
+     {  
         name: "Sonic Rewrite Round 2",
         creator: "Springless",
         art: "images/rewrite-round-2.webp",
         review: "To be Written", 
         download: "https://gamebanana.com/mods/599931"      
     },
-    {
+    {   
         name: "FNF Funkmon",
-        creator: "",
-        art: "",
+        creator: "Matsuzaka Satou (I think)",
+        art: "images/Funkmon.jpg",
         review: "", 
-        download: ""      
+        download: "https://gamebanana.com/mods/404930"      
     },
     {
         name: "FNF VS Silly Billy",
-        creator: "",
-        art: "",
+        creator: "Churgney Gurgney",
+        art: "images/SillyBilly.jpg",
         review: "", 
-        download: ""      
+        download: "https://gamebanana.com/mods/538331"      
     },
     {
         name: "FNF Vs Gorefield",
-        creator: "",
-        art: "",
+        creator: "BitfoxOriginal",
+        art: "images/Gorefield.jpg",
         review: "", 
-        download: ""      
+        download: "https://gamebanana.com/mods/501201"      
     },
-     {
-        name: "",
-        creator: "",
-        art: "",
+     { 
+        name: "FNF VS Darksheep With Modchart", 
+        creator: "KadeDeveloper",
+        art: "images/FNFDarkSheepWIthModchart.webp",
         review: "", 
-        download: ""       
+        download: "https://gamebanana.com/mods/427417"       
     },
-     {
-        name: "",
-        creator: "",
-        art: "",
+     {  
+        name: "FNF Vs Geometry Dash",
+        creator: "ItsMeGeoGD",
+        art: "images/FNFGEo.jpg", 
         review: "", 
-        download: ""      
+        download: "https://gamebanana.com/mods/679610"       
     },
      {
         name: "",
