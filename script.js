@@ -7,14 +7,91 @@ const mods =[
         download: "https://archive.org/details/vs-catnap"
     },
     {
+        name: "Indie Cross",
+         creator: "No Clue",  
+        art: "",
+        review: "This is an amazing mod, with amazing songs. However.. This mod is also VERY HARD. Those who haven't the pacience for it beware.",
+        download: "https://gamejolt.com/games/indiecross/643540 "
+    },  
+    {
+        name: "Jaiden Animations: Breaking Point",
+        creator: "NO clue",
+        art: "Not yet",
+        review: "This mod is very well thought out.", 
+        download: ""      
+    },
+     {
+        name: "Sonic Rewrite Round 2",
+        creator: "",
+        art: "",
+        review: "", 
+        download: ""      
+    },
+    {
+        name: "FNF Funkmon",
+        creator: "",
+        art: "",
+        review: "", 
+        download: ""      
+    },
+    {
+        name: "FNF VS Silly Billy",
+        creator: "",
+        art: "",
+        review: "", 
+        download: ""      
+    },
+    {
+        name: "FNF Vs Gorefield",
+        creator: "",
+        art: "",
+        review: "", 
+        download: ""      
+    },
+     {
         name: "",
         creator: "",
         art: "",
-        review: "",
-        download: "https://gamebanana.com/mods/599931"
-    }
+        review: "", 
+        download: ""       
+    },
+     {
+        name: "",
+        creator: "",
+        art: "",
+        review: "", 
+        download: ""      
+    },
+     {
+        name: "",
+        creator: "",
+        art: "",
+        review: "", 
+        download: ""      
+    },
+     {
+        name: "",
+        creator: "",
+        art: "",
+        review: "", 
+        download: ""      
+    },
+     {
+        name: "",
+        creator: "",
+        art: "",
+        review: "", 
+        download: ""      
+    },
+     {
+        name: "",
+        creator: "",
+        art: "",
+        review: "", 
+        download: ""      
+    },
 ];
-
+      
 const modContainer = document.getElementById("modContainer");
 function displayMods(){
     modContainer.innerHTML="";
