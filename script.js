@@ -22,10 +22,10 @@ const mods =[
     },
      {
         name: "Sonic Rewrite Round 2",
-        creator: "",
-        art: "",
-        review: "", 
-        download: ""      
+        creator: "Springless",
+        art: "images/rewrite-round-2.webp",
+        review: "To be Written", 
+        download: "https://gamebanana.com/mods/599931"      
     },
     {
         name: "FNF Funkmon",
