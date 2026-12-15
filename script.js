@@ -52,7 +52,7 @@ const mods =[
         name: "FNF VS Darksheep With Modchart", 
         creator: "KadeDeveloper",
         art: "images/FNFDarkSheepWIthModchart.webp",
-        review: "", 
+        review: "Um.. This one is very very hard. All I have to say. (I have only beat it once)", 
         download: "https://gamebanana.com/mods/427417"       
     }, 
      {   
@@ -86,22 +86,22 @@ const mods =[
      /*{
         name: "",
         creator: "",
-        art: "",
+        art: "",  
         review: "", 
-        download: ""      
-    },*/
-];
-      
+        download: ""       
+    },*/   
+];  
+       
 const modContainer = document.getElementById("modContainer");
-function displayMods(){
-    modContainer.innerHTML="";
+function displayMods(){  
+    modContainer.innerHTML=""; 
     mods.forEach((mod, index)=> {
     const card = document.createElement("div")
     card.className = "mod-card";
     card.innerHTML = `<div class="mod-art"> <img src="${mod.art}" alt="${mod.name}"> </div> <div class="mod-info"> <h3>${mod.name}</h3> <p>Created by ${mod.creator}</p> </div>`;
     card.addEventListener("click", () => openMod(index));
     modContainer.appendChild(card);
-
+ 
 
     });
 }
