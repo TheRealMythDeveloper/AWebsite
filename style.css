@@ -366,8 +366,8 @@ margin-bottom: 10px;
 
     }
     .popup-art {
-        width: 100%;
-        height:220px;
+        width: 100%; 
+        height:220px; 
         min-height:0;
 
     }
@@ -375,7 +375,7 @@ margin-bottom: 10px;
         padding:30px 22px;
     }
     
-} 
+}   
 
 
       
@@ -399,4 +399,4 @@ margin-bottom: 10px;
     color: #aaa8b8;
     font-size: 16px;
     line-height: 1.9;
-}
+}  
