@@ -16,6 +16,15 @@ andd
 a cool about page. 
 A lot of work was put on trying to make cool CSS, but in the end it wasn't quite good. 
 
+Setup/Use
+
+If you want to visit the website and see my awesome reviews, go here!
+https://therealmythdeveloper.github.io/AWebsite/
+
+The site runs on browsers!
+
+![This is an image of the mods on the mod page.](image.png)
+
 AI USE 
 I did use ai. I used it to help me to code the CSS..
 Which wasn't very good.
